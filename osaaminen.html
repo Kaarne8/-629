@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Osaamiset ja projektit.">
+    <title>Osaaminen ja projektit | Omat sivut</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#sisalto">Siirry sisältöön</a>
+
+    <header class="header">
+        <nav class="navigation" aria-label="Päävalikko">
+
+            <a class="logo" href="index.html">Omat sivut</a>
+
+            <button class="menu-toggle" type="button"
+                aria-label="Avaa valikko"
+                aria-expanded="false"
+                aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Etusivu</a></li>
+                <li><a href="minusta.html">Minusta</a></li>
+                <li><a href="osaaminen.html" aria-current="page">Osaaminen ja projektit</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main id="sisalto">
+
+        <section class="section page-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">Mitä olen oppinut</p>
+                <h1>Osaaminen ja projektit</h1>
+
+                <p>
+                    Tällä sivulla esittelen oppimiani taitoja ja
+                    tekemiäni projekteja.
+                </p>
+            </div>
+
+            <div class="card-grid">
+
+                <!-- Osaaminen -->
+                <article class="info-card">
+
+                    <h2>Osaaminen</h2>
+
+                    <p>
+                        Olen oppinut Pythonia, JavaScriptiä ja HTML/CSS:ää. Olen myös omalla ajallani oppinut tietoturvaan liittyviä asioita.
+                        Olen myös pitkään harjoitellut Linuxin käyttöä. VsCode, GitHub ja Git ovat myös tulleet tutuiksi.
+                    </p>
+
+                </article>
+
+                <!-- Muistipeli -->
+                <article class="project-card">
+
+                    <p class="project-label">GitHub-projekti</p>
+
+                    <h2>Muistipeli</h2>
+
+                    <p>
+                        JavaScriptillä toteutettu muistipeli.
+                        Projektissa olen harjoitellut JavaScriptin käyttöä,
+                        käyttöliittymän rakentamista ja GitHubin käyttöä.
+                    </p>
+
+                    <a class="text-link"
+                        href="https://github.com/Kaarne8/-826"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Katso muistipelin koodi GitHubissa ↗
+                    </a>
+
+                </article>
+
+            </div>
+
+            <div class="github-link">
+
+                <p>
+                    Lisää projektejani ja koodiani löytyy GitHub-profiilistani.
+                </p>
+
+                <a class="text-link"
+                    href="https://github.com/Kaarne8"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Avaa GitHub-profiili ↗
+                </a>
+
+            </div>
+
+            <div class="page-links">
+
+                <a class="button button-secondary" href="index.html">
+                    Etusivulle
+                </a>
+
+                <a class="button button-primary" href="minusta.html">
+                    Minusta
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Alatunniste -->
+    <footer class="footer">
+        <p>© Samuel</p>
+    </footer>
+
+</body>
+</html>

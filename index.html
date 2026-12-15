@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Henkilökohtaiset verkkosivut">
+    <title>Etusivu | Omat sivut</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#sisalto">Siirry sisältöön</a>
+
+    <!-- Yläpalkki -->
+    <header class="header">
+        <nav class="navigation" aria-label="Päävalikko">
+
+            <a class="logo" href="index.html">Omat sivut</a>
+
+            <button class="menu-toggle" type="button"
+                aria-label="Avaa valikko"
+                aria-expanded="false"
+                aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" aria-current="page">Etusivu</a></li>
+                <li><a href="minusta.html">Minusta</a></li>
+                <li><a href="osaaminen.html">Osaaminen ja projektit</a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <main id="sisalto">
+
+        <!-- Etusivu -->
+        <section class="section">
+
+            <p class="eyebrow">Etusivu</p>
+
+            <h1>Mitä sivut pitävät sisällään</h1>
+
+            <p class="hero-text">
+                Tervetuloa sivuilleni. Täällä esittelen itseäni,
+                opiskeluani, osaamistani ja tekemiäni projekteja.
+            </p>
+
+            <div class="hero-links">
+                <a class="button button-primary" href="minusta.html">
+                    Tietoa minusta
+                </a>
+
+                <a class="button button-secondary" href="osaaminen.html">
+                    Katso osaaminen ja projektit
+                </a>
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <!-- Alatunniste -->
+    <footer class="footer">
+        <p>© Samuel</p>
+    </footer>
+
+</body>
+</html>
